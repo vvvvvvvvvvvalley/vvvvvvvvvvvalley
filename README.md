@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## Hi there 👋 privet privet im a student of ✨bsufl✨
 <!--
 **vvvvvvvvvvvalley/vvvvvvvvvvvalley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
